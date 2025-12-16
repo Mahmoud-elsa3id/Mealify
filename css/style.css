@@ -1,0 +1,304 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+}
+.container-nav {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+    
+}
+
+.navbar {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    z-index: 999;
+    align-items: baseline;
+}
+
+.navbar .nav-log {}
+
+.navbar .nav-menu {}
+
+.navbar .nav-menu ul {
+    display: flex;
+
+}
+
+.navbar .nav-menu ul li {
+    padding: 15px;
+    list-style: none;
+    font-size: 20px;
+
+
+}
+
+.navbar .nav-menu ul li a {
+    color: rgb(0, 0, 0);
+    opacity: .7;
+}
+
+.navbar .nav-icon {
+    width: 100px;
+}
+
+/* first page */
+
+.hero{
+    padding: 150px 0;
+    height: 100vh;
+        background-color: #EEEEEE;
+
+}
+.header-img{
+transition: rotate 1s;
+}
+.header-img:hover {
+    rotate: 10deg;
+}
+.header-text  button{
+    padding: 20px 20px 20px 30px;
+    background-color: #E61414;
+    border: 1px solid #E61414;
+    border-radius: 10px 100px 100px 300px;
+
+    color: white;
+}
+.header-text  button:hover{
+
+}
+
+.header-text i {
+    color: rgb(0, 0, 0);
+    ;
+    border-radius: 10px;
+    font-size: 30px;
+}
+
+
+/* chifs-page */
+.chifs{
+padding: 50px 100px 100px 100px;
+}
+.chefs-title{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.chefs-title .t1-1 {
+    opacity: .6;
+}
+
+.chefs-title .t1-2 {
+    color: #D53333;
+}
+.chif{
+    border: 5px solid #EDECE8 ;
+    text-align: center;
+    margin: 0 5px;
+    border-radius: 10px;
+    transition: transform .4s;
+
+}
+.chif:hover {
+    transform: scale(1.1);
+}
+
+
+
+
+/* Gallery three */
+
+
+.Check-Our-Gallery {
+    width: 100%;
+    columns: 1;
+}
+
+.gallery {
+    padding: 60px ;
+    background-color: #EEEEEE;
+
+}
+
+.gallery-title {
+    text-align: center;
+}
+
+.gallery-title .t1-3 {
+    color: #D43D3D;
+}
+
+.our-gallery {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    margin: 0 0 0 20px;
+
+
+    overflow: hidden;
+}
+.gallery-imges{
+    margin: 2px;
+}
+.our-gallery .gallery-imges {
+    transition: transform .6s;
+
+}
+
+.our-gallery .gallery-backgorund {
+    background-color: rgba(0, 0, 0, 0.4);
+display: flex;
+flex-direction: column;
+justify-content: center;
+
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform: translatey(1000px);
+    color: white;
+    text-align: center;
+    transition: transform 1s;
+
+}
+
+.our-gallery:hover .gallery-backgorund {
+    transform: translate(0);
+}
+
+.gallery-imges:hover {
+    transform: scale(1.3);
+}
+
+.our-gallery .gallery-imges img {
+    width: 100%;
+}
+
+
+/* <!-- page-contact --> */
+
+.contact-txt p{
+text-align: center;
+opacity: .6;
+
+}
+ .contact-txt .us{
+color: #CF1616;
+}
+ .contact-txt h2{
+text-align: center;
+
+
+}
+.contact-items{
+    background-color:#EEEEEE ;
+    padding: 10px 0;
+    margin-top: 10px;
+}
+.contact-icon{
+  margin:0 10px;
+
+}
+.contact-icon i {
+    color: white;
+    font-size: 20px;
+    background-color:#CE1212 ;
+    width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 5px solid #CE1212;
+}
+.contact {
+    padding: 100px;
+  }
+.form{
+    margin-top: 30px;
+}
+
+/* <!-- foter-page --> */
+
+
+.sections{
+    color: white;
+ }
+ .foter {
+    width: 100%;
+    padding-top: 20px;
+    background-color: #000000;
+
+}
+
+.f1-section {
+    color: white;
+    width: 100%;
+    display: flex;
+
+}
+
+.section1-foter {
+   
+}
+
+.section1-foter img {
+    width: 50px;
+   
+
+}
+.f1-icons i{
+font-size: 30px;
+margin: 0 7px;
+}
+.section2-foter p {
+    font-size: 15px;
+}
+
+.section2-foter input {
+    width: 450px;
+    height: 50px;
+}
+
+.section2-foter button {
+    border: 5px solid #E61414;
+    background-color: #E61414;
+    padding: 13px 30px;
+    color: white;
+}
+
+.section2-foter ul {
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.section2-foter ul li img {
+    vertical-align: middle;
+}
+
+.section2-foter ul li {
+    list-style: none;
+    vertical-align: middle;
+   width: 50%;
+
+}
+
+.section3-foter {}
+
+.section3-foter i {
+    color: #ff0000;
+}

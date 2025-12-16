@@ -1,0 +1,18 @@
+@media screen and (min-width:768px){
+  
+    .Check-Our-Gallery{
+        columns: 2;
+            background-color: #EEEEEE;
+    }
+   
+}
+@media screen and (min-width:1024px){
+    .Check-Our-Gallery{
+        columns: 3;
+            background-color: #EEEEEE;
+
+    }
+
+
+
+}
